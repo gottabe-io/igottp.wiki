@@ -1,4 +1,4 @@
-[igottp](../README.md) / [Exports](../modules.md) / HttpClientBuilder
+[igottp](../../igottp#readme) / [Exports](modules) / HttpClientBuilder
 
 # Interface: HttpClientBuilder
 
@@ -6,26 +6,26 @@
 
 ### Methods
 
-- [build](HttpClientBuilder.md#build)
-- [withBaseUrl](HttpClientBuilder.md#withbaseurl)
-- [withCharset](HttpClientBuilder.md#withcharset)
-- [withFetchInvoker](HttpClientBuilder.md#withfetchinvoker)
-- [withHeaderSetCallback](HttpClientBuilder.md#withheadersetcallback)
-- [withPredefinedHeaders](HttpClientBuilder.md#withpredefinedheaders)
-- [withResponseHeadersCallback](HttpClientBuilder.md#withresponseheaderscallback)
-- [withType](HttpClientBuilder.md#withtype)
+- [build](#build)
+- [withBaseUrl](#withbaseurl)
+- [withCharset](#withcharset)
+- [withFetchInvoker](#withfetchinvoker)
+- [withHeaderSetCallback](#withheadersetcallback)
+- [withPredefinedHeaders](#withpredefinedheaders)
+- [withResponseHeadersCallback](#withresponseheaderscallback)
+- [withType](#withtype)
 
 ## Methods
 
 ### build
 
-▸ **build**(): [`HttpClient`](HttpClient.md)
+▸ **build**(): [`HttpClient`](HttpClient)
 
 Build the HTTP client
 
 #### Returns
 
-[`HttpClient`](HttpClient.md)
+[`HttpClient`](HttpClient)
 
 #### Defined in
 
@@ -57,7 +57,7 @@ ___
 
 ### withCharset
 
-▸ **withCharset**(`charset`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withCharset**(`charset`): [`HttpClientBuilder`]()
 
 Sets a Charset to be used
 
@@ -69,7 +69,7 @@ Sets a Charset to be used
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 
@@ -79,7 +79,7 @@ ___
 
 ### withFetchInvoker
 
-▸ **withFetchInvoker**(`fetchInvoker`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withFetchInvoker**(`fetchInvoker`): [`HttpClientBuilder`]()
 
 Set a function to call fetch
 
@@ -91,7 +91,7 @@ Set a function to call fetch
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 
@@ -101,7 +101,7 @@ ___
 
 ### withHeaderSetCallback
 
-▸ **withHeaderSetCallback**(`headerSetCallback`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withHeaderSetCallback**(`headerSetCallback`): [`HttpClientBuilder`]()
 
 A callback to change request headers
 
@@ -113,7 +113,7 @@ A callback to change request headers
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 
@@ -123,7 +123,7 @@ ___
 
 ### withPredefinedHeaders
 
-▸ **withPredefinedHeaders**(`predefHeaders`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withPredefinedHeaders**(`predefHeaders`): [`HttpClientBuilder`]()
 
 The HTTP client will send these headers on every request it sends
 
@@ -135,7 +135,7 @@ The HTTP client will send these headers on every request it sends
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 
@@ -145,7 +145,7 @@ ___
 
 ### withResponseHeadersCallback
 
-▸ **withResponseHeadersCallback**(`responseHeadersCallback`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withResponseHeadersCallback**(`responseHeadersCallback`): [`HttpClientBuilder`]()
 
 A callback to retrieve the response headers
 
@@ -157,7 +157,7 @@ A callback to retrieve the response headers
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 
@@ -167,7 +167,7 @@ ___
 
 ### withType
 
-▸ **withType**(`type`): [`HttpClientBuilder`](HttpClientBuilder.md)
+▸ **withType**(`type`): [`HttpClientBuilder`]()
 
 Specifies the type of the request for all requests.
 <p>Possible types are:</p>
@@ -185,7 +185,7 @@ Specifies the type of the request for all requests.
 
 #### Returns
 
-[`HttpClientBuilder`](HttpClientBuilder.md)
+[`HttpClientBuilder`]()
 
 #### Defined in
 

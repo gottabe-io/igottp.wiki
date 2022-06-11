@@ -1,4 +1,4 @@
-[igottp](../README.md) / [Exports](../modules.md) / HttpClient
+[igottp](../../igottp#readme) / [Exports](modules) / HttpClient
 
 # Interface: HttpClient
 
@@ -8,15 +8,15 @@ The interface for a http client
 
 ### Methods
 
-- [delete](HttpClient.md#delete)
-- [get](HttpClient.md#get)
-- [patch](HttpClient.md#patch)
-- [patchForEntity](HttpClient.md#patchforentity)
-- [post](HttpClient.md#post)
-- [postForEntity](HttpClient.md#postforentity)
-- [put](HttpClient.md#put)
-- [putForEntity](HttpClient.md#putforentity)
-- [request](HttpClient.md#request)
+- [delete](#delete)
+- [get](#get)
+- [patch](#patch)
+- [patchForEntity](#patchforentity)
+- [post](#post)
+- [postForEntity](#postforentity)
+- [put](#put)
+- [putForEntity](#putforentity)
+- [request](#request)
 
 ## Methods
 

@@ -1,4 +1,4 @@
-[igottp](../../README.md) / Exports
+[igottp](../../igottp#readme) / Exports
 
 # igottp
 
@@ -6,8 +6,8 @@
 
 ### Interfaces
 
-- [HttpClient](interfaces/HttpClient)
-- [HttpClientBuilder](interfaces/HttpClientBuilder)
+- [HttpClient](HttpClient)
+- [HttpClientBuilder](HttpClientBuilder)
 
 ### Variables
 
@@ -96,13 +96,13 @@
 
 ### builder
 
-▸ **builder**(): [`HttpClientBuilder`](interfaces/HttpClientBuilder.md)
+▸ **builder**(): [`HttpClientBuilder`](HttpClientBuilder)
 
 Create a builder
 
 #### Returns
 
-[`HttpClientBuilder`](interfaces/HttpClientBuilder.md)
+[`HttpClientBuilder`](HttpClientBuilder)
 
 #### Defined in
 
